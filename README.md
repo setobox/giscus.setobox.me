@@ -1,3 +1,3 @@
-# giscus
+# Blog Comments
 
-For comments.
+Use [giscus](https://giscus.app/) for comments.
